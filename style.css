@@ -1,0 +1,127 @@
+:root {
+  
+  --navy-950: hsl(233, 47%, 7%);
+  --blue-950: hsl(244, 38%, 16%);
+  --purple-500: hsl(277, 64%, 61%);
+
+  
+  --white: hsl(0, 0%, 100%);
+  --white-paragraph: hsla(0, 0%, 100%, 0.75);
+  --white-stat: hsla(0, 0%, 100%, 0.6);
+
+  --font-main: 'Inter', sans-serif;
+  --font-alt: 'Lexend Deca', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--navy-950);
+  font-family: var(--font-main);
+  font-size: 15px;
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 2rem;
+}
+
+
+.card {
+  background-color: var(--blue-950);
+  display: flex;
+  flex-direction: row; 
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 1100px;
+}
+
+
+.card__image {
+  background: linear-gradient(
+      rgba(170, 92, 219, 0.6),
+      rgba(170, 92, 219, 0.6)
+    ),
+    url('./images/image-header-desktop.jpg') center/cover no-repeat;
+  width: 50%;
+}
+
+
+.card__content {
+  width: 50%;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card__content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.card__content .accent {
+  color: var(--purple-500);
+}
+
+.card__content p {
+  color: var(--white-paragraph);
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+}
+
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.stat h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.stat span {
+  display: block;
+  font-family: var(--font-alt);
+  color: var(--white-stat);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-top: 0.4rem;
+}
+
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    text-align: center;
+    max-width: 90%;
+  }
+
+  .card__image {
+    width: 100%;
+    height: 250px;
+    background: linear-gradient(
+        rgba(170, 92, 219, 0.6),
+        rgba(170, 92, 219, 0.6)
+      ),
+      url('./images/image-header-mobile.jpg') center/cover no-repeat;
+  }
+
+  .card__content {
+    width: 100%;
+    padding: 2rem;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
