@@ -15,7 +15,7 @@
 
 
 - **Solution URL:** [https://github.com/Raneem-Sameer/stats-preview-card-component.git]
-- **Live Site URL:** [Add your live site link here] 
+- **Live Site URL:** [https://raneem-sameer.github.io/stats-preview-card-component/] 
 
 ---
 
@@ -54,4 +54,5 @@ Thanks to **Frontend Mentor** for the challenge and community feedback!
 
 - **Frontend Mentor Profile:** [https://www.frontendmentor.io/profile/Raneem-Sameer]
 - **GitHub:** [https://github.com/Raneem-Sameer] 
+
 
